@@ -123,9 +123,14 @@ function LoginForm() {
               onChange={(e) => setEmail(e.target.value)}
               required
             />
-            <label className="block text-sm font-medium text-loopy-900 mb-1">
-              Contraseña
-            </label>
+            <div className="flex items-center justify-between mb-1">
+              <label className="block text-sm font-medium text-loopy-900">
+                Contraseña
+              </label>
+              <Link href="/forgot-password" className="text-xs text-bridge font-medium hover:underline">
+                ¿Olvidaste tu contraseña?
+              </Link>
+            </div>
             <input
               type="password"
               className="w-full mb-6 px-3 py-2 rounded-lg border border-loopy-50 focus:outline-none focus:ring-2 focus:ring-bridge/60"
